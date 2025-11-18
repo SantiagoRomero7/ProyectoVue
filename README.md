@@ -367,18 +367,6 @@ server: {
 7. ✅ **Responsive design**: La interfaz se adapta a diferentes tamaños de pantalla
 8. ✅ **Accesibilidad**: Uso de etiquetas semánticas y estructura clara
 
-## 📞 Información de Contacto
-
-Si tienes dudas sobre la prueba técnica:
-- **Email**: adrian.araque@optimunsoft.co
-- **Teléfono**: +57 3132476190 (8 a.m -> 5 p.m)
-
-## 📅 Fecha de Entrega
-
-**Fecha límite**: Martes 18 de noviembre de 2025 - 11:00 a.m
-
-**Medio de entrega**: Correo electrónico a adrian.araque@optimunsoft.co
-
 ---
 
 ## 🎯 Resumen Rápido
